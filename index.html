@@ -4,13 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-    <title>Document</title>
+    <link rel="stylesheet" href="css/desktop.css" media="(min-width: 1200px)">
+    <link rel="stylesheet" href="css/tablet.css" media="(min-width: 641px) and (max-width: 1199px)">
+    <title>NOEMI</title>
 </head>
 <body>
     <header class="header" id="main">
         <div class="header__container container">
             <div class="header__wrapper">
-                <img class="header__logo" src="svg/noemi-logo.svg" alt="Noemi">
+                <a href="#" class="header__logo">
+                    <img src="svg/noemi-logo.svg" alt="Noemi">
+                </a>
                 <nav class="header__nav-wrapper">
                     <a class="header__nav-link" href="#main">Главная</a>
                     <a class="header__nav-link" href="#trends">Посты</a>
@@ -19,8 +23,10 @@
                     <a class="header__nav-link" href="#themes">Темы</a>
                     <a class="header__nav-link" href="#contacts">Контакты</a>
                 </nav>
+                <input class="header__burger-menu__input" type="checkbox" id="side-menu"/>
+                <label class="header__burger-menu__hamb" for="side-menu"><span class="header__burger-menu__hamb-line"></span></label>
             </div>
-            <h1 class="header__title">Блог о творчестве, спорте и образе жизни</h1>
+            <h1 class="header__title">Блог о творчестве, спорте и&nbsp;образе жизни</h1>
         </div>
     </header>
     <main>
@@ -30,54 +36,82 @@
                 <article class="trend__article">
                     <img class="trend__article-img" src="images/trend1.jpg" alt="Сад на подоконнике">
                     <div class="trend__article-wrap">
-                        <div class="trend__article-tags">
-                            <span class="trend__article-tag">Lifestyle</span>
-                            <span class="trend__article-tag">Interior</span>
-                        </div>
-                        <h3 class="trend__article-title">Сейчас в тренде: сад на подоконнике</h3>
+                        <ul class="trend__article-tags">
+                            <li class="trend__article-tag">
+                                <a href="#">Lifestyle</a>
+                            </li>
+                            <li class="trend__article-tag">
+                                <a href="#">Interior</a>
+                            </li>
+                        </ul>
+                        <h3 class="trend__article-title">
+                            <a href="#">Сейчас в тренде: сад на подоконнике</a>
+                        </h3>
                     </div>
                 </article>
                 <article class="trend__article">
                     <img class="trend__article-img" src="images/trend2.jpg" alt="Много сыра">
                     <div class="trend__article-wrap">
-                        <div class="trend__article-tags">
-                            <span class="trend__article-tag">Food</span>
-                        </div>
-                        <h3 class="trend__article-title">Сыры на красивых картинках из интернета: какие они на вкус?</h3>
+                        <ul class="trend__article-tags">
+                            <li class="trend__article-tag">
+                                <a href="#">Food</a>
+                            </li>
+                        </ul>
+                        <h3 class="trend__article-title">
+                            <a href="#">Сыры на красивых картинках из интернета: какие они на вкус?</a>
+                        </h3>
                     </div>
                 </article>
                 <article class="trend__article">
                     <img class="trend__article-img" src="images/trend3.jpg" alt="Горы">
                     <div class="trend__article-wrap">
-                        <div class="trend__article-tags">
-                            <span class="trend__article-tag">Lifestyle</span>
-                            <span class="trend__article-tag">Travel</span>
-                        </div>
-                        <h3 class="trend__article-title">Собираемся в первый поход в горы</h3>
+                        <ul class="trend__article-tags">
+                            <li class="trend__article-tag">
+                                <a href="#">Lifestyle</a>
+                            </li>
+                            <li class="trend__article-tag">
+                                <a href="#">Travel</a>
+                            </li>
+                        </ul>
+                        <h3 class="trend__article-title">
+                            <a href="#">Собираемся в первый поход в горы</a>
+                        </h3>
                     </div>
                 </article>
                 <article class="trend__article">
                     <img class="trend__article-img" src="images/trend4.jpg" alt="Много лимонов">
                     <div class="trend__article-wrap">
-                        <div class="trend__article-tags">
-                            <span class="trend__article-tag">Food</span>
-                            <span class="trend__article-tag">Health</span>
-                        </div>
-                        <h3 class="trend__article-title">Сейчас в тренде: сколько витамина C в лимонах?</h3>
+                        <ul class="trend__article-tags">
+                            <li class="trend__article-tag">
+                                <a href="#">Food</a>
+                            </li>
+                            <li class="trend__article-tag">
+                                <a href="#">Health</a>
+                            </li>
+                        </ul>
+                        <h3 class="trend__article-title">
+                            <a href="#">Сейчас в тренде: сколько витамина C в лимонах?</a>
+                        </h3>
                     </div>
                 </article>
             </div>
         </section>
         <div class="main__container container">
-            <section class="article" id="articles">
+            <div class="article" id="articles">
                 <article class="article__card">
                     <img class="article__img" src="images/last-post1.jpg" alt="Пляж на рассвете">
                     <div class="article__wrap">
-                        <div class="article__tags">
-                            <span class="article__tag">Travel</span>
-                            <span class="article__tag">Health</span>
-                        </div>
-                        <h3 class="article__title">10 мест, ради которых стоит проснуться на рассвете</h3>
+                        <ul class="article__tags">
+                            <li class="article__tag">
+                                <a href="#">Travel</a>
+                            </li>
+                            <li class="article__tag">
+                                <a href="#">Health</a>
+                            </li>
+                        </ul>
+                        <h3 class="article__title">
+                            <a href="#">10 мест, ради которых стоит проснуться на рассвете</a>
+                        </h3>
                         <div class="article__info-wrap">
                             <time class="article__date" datetime="2019-06-10">10 июня 2019</time>
                             <span class="article__author">Неизвестный автор</span>
@@ -90,11 +124,17 @@
                 <article class="article__card">
                     <img class="article__img" src="images/last-post2.jpg" alt="Девушка занимается йогой на пляже">
                     <div class="article__wrap">
-                        <div class="article__tags">
-                            <span class="article__tag">Health</span>
-                            <span class="article__tag">Lifestyle</span>
-                        </div>
-                        <h3 class="article__title">Йога для начинающих в домашних условиях</h3>
+                        <ul class="article__tags">
+                            <li class="article__tag">
+                                <a href="#">Health</a>
+                            </li>
+                            <li class="article__tag">
+                                <a href="#">Lifestyle</a>
+                            </li>
+                        </ul>
+                        <h3 class="article__title">
+                            <a href="#">Йога для начинающих в домашних условиях</a>
+                        </h3>
                         <div class="article__info-wrap">
                             <time class="article__date" datetime="2019-06-10">10 июня 2019</time>
                             <span class="article__author">Неизвестный автор</span>
@@ -107,30 +147,40 @@
                 <article class="article__card">
                     <img class="article__img" src="images/last-post3.jpg" alt="Девушка на концерте">
                     <div class="article__wrap">
-                        <div class="article__tags">
-                            <span class="article__tag">Music</span>
-                        </div>
-                        <h3 class="article__title">Лучшие музыкальные фестивали этого лета</h3>
+                        <ul class="article__tags">
+                            <li class="article__tag">
+                                <a href="#">Music</a>
+                            </li>
+                        </ul>
+                        <h3 class="article__title">
+                            <a href="#">Лучшие музыкальные фестивали этого лета</a>
+                        </h3>
                         <div class="article__info-wrap">
                             <time class="article__date" datetime="2019-06-10">10 июня 2019</time>
                             <span class="article__author">Неизвестный автор</span>
                         </div>
                         <p class="article__text">
                             Лето на носу, а сним и музыкальные фестивали. На каком же из них вы разобьете свою палатку?
-                        </p>
-                        <p class="article__text">
-                            Мы составляем список лучших летних фестивалей по всему миру.
+                            <span>
+                                Мы составляем список лучших летних фестивалей по всему миру.
+                            </span>
                         </p>
                     </div>
                 </article>
                 <article class="article__card">
                     <img class="article__img" src="images/last-post4.jpg" alt="Обеденный стол">
                     <div class="article__wrap">
-                        <div class="article__tags">
-                            <span class="article__tag">Lifestyle</span>
-                            <span class="article__tag">Food</span>
-                        </div>
-                        <h3 class="article__title">Наукоёмкий подход к кулинарии</h3>
+                        <ul class="article__tags">
+                            <li class="article__tag">
+                                <a href="#">Lifestyle</a>
+                            </li>
+                            <li class="article__tag">
+                                <a href="#">Food</a>
+                            </li>
+                        </ul>
+                        <h3 class="article__title">
+                            <a href="#">Наукоёмкий подход к кулинарии</a>
+                        </h3>
                         <div class="article__info-wrap">
                             <time class="article__date" datetime="2019-06-10">10 июня 2019</time>
                             <span class="article__author">Неизвестный автор</span>
@@ -143,12 +193,20 @@
                 <article class="article__card">
                     <img class="article__img" src="images/last-post5.jpg" alt="Подушка с принтом">
                     <div class="article__wrap">
-                        <div class="article__tags">
-                            <span class="article__tag">Lifestyle</span>
-                            <span class="article__tag">Interior</span>
-                            <span class="article__tag">Art</span>
-                        </div>
-                        <h3 class="article__title">Делаем модные принты на подушках для интерьера</h3>
+                        <ul class="article__tags">
+                            <li class="article__tag">
+                                <a href="#">Lifestyle</a>
+                            </li>
+                            <li class="article__tag">
+                                <a href="#">Interior</a>
+                            </li>
+                            <li class="article__tag">
+                                <a href="#">Art</a>
+                            </li>
+                        </ul>
+                        <h3 class="article__title">
+                            <a href="#">Делаем модные принты на подушках для интерьера</a>
+                        </h3>
                         <div class="article__info-wrap">
                             <time class="article__date" datetime="2019-06-10">10 июня 2019</time>
                             <span class="article__author">Неизвестный автор</span>
@@ -158,7 +216,7 @@
                         </p>
                     </div>
                 </article>
-            </section>
+            </div>
             <aside class="aside">
                 <section class="aside__new-posts">
                     <h4 class="aside__new-posts__title aside__title">Новые посты</h4>
@@ -211,34 +269,62 @@
                 </section>
                 <section class="aside__tags" id="tags">
                     <h4 class="aside__tags__title aside__title">Теги</h4>
-                    <div class="aside__tags__wrap">
-                        <p class="aside__tags__text">Fashion</p>
-                        <p class="aside__tags__text">Music</p>
-                        <p class="aside__tags__text">Lifestyle</p>
-                        <p class="aside__tags__text">Art</p>
-                        <p class="aside__tags__text">Interior</p>
-                        <p class="aside__tags__text">Travel</p>
-                        <p class="aside__tags__text">Food</p>
-                        <p class="aside__tags__text">Health</p>
-                    </div>
+                    <ul class="aside__tags__wrap">
+                        <li class="aside__tags__text">
+                            <a href="#">Fashion</a>
+                        </li>
+                        <li class="aside__tags__text">
+                            <a href="#">Music</a>
+                            </li>
+                        <li class="aside__tags__text">
+                            <a href="#">Lifestyle</a>
+                            </li>
+                        <li class="aside__tags__text">
+                            <a href="#">Art</a>
+                            </li>
+                        <li class="aside__tags__text">
+                            <a href="#">Interior</a>
+                            </li>
+                        <li class="aside__tags__text">
+                            <a href="#">Travel</a>
+                            </li>
+                        <li class="aside__tags__text">
+                            <a href="#">Food</a>
+                            </li>
+                        <li class="aside__tags__text">
+                            <a href="#">Health</a>
+                            </li>
+                    </ul>
                 </section>
                 <section class="aside__themes" id="themes">
                     <h4 class="aside__themes__title aside__title">Темы</h4>
-                    <div class="aside__themes__wrap">
-                        <p class="aside__themes__text">Красота<sup>12</sup></p>
-                        <p class="aside__themes__text">Здоровье<sup>4</sup></p>
-                        <p class="aside__themes__text">Образ жизни<sup>145</sup></p>
-                        <p class="aside__themes__text">Музыка<sup>28</sup></p>
-                        <p class="aside__themes__text">Спорт<sup>62</sup></p>
-                        <p class="aside__themes__text">Йога<sup>8</sup></p>
-                    </div>
+                    <ul class="aside__themes__wrap">
+                        <li class="aside__themes__text">
+                            <a href="#">Красота<sup>12</sup></a>
+                        </li>
+                        <li class="aside__themes__text">
+                            <a href="#">Здоровье<sup>4</sup></a>
+                        </li>
+                        <li class="aside__themes__text">
+                            <a href="#">Образ жизни<sup>145</sup></a>
+                        </li>
+                        <li class="aside__themes__text">
+                            <a href="#">Музыка<sup>28</sup></a>
+                        </li>
+                        <li class="aside__themes__text">
+                            <a href="#">Спорт<sup>62</sup></a>
+                        </li>
+                        <li class="aside__themes__text">
+                            <a href="#">Йога<sup>8</sup></a>
+                        </li>
+                    </ul>
                 </section>
             </aside>
         </div>
         <section class="production container">
             <h2 class="production__title">Наши изделия</h2>
             <div class="production__cards">
-                <div class="production__card">
+                <article class="production__card">
                     <img src="images/shop-item-desk1.jpg" alt="Подушка с принтом" class="production__img">
                     <h3 class="production__card-title">Подушки на диван</h3>
                     <p class="production__card-text">
@@ -248,8 +334,8 @@
                         <p class="production__card-price"><del class="production__card-old-price">1000 ₽</del>800 ₽</p>
                         <button class="production__card-button">В магазин</button>
                     </div>
-                </div>                
-                <div class="production__card">
+                </article>                
+                <article class="production__card">
                     <img src="images/shop-item-desk2.jpg" alt="Кукла 'зайчик'" class="production__img">
                     <h3 class="production__card-title">Кукла «Зайчик»</h3>
                     <p class="production__card-text">
@@ -259,8 +345,8 @@
                         <p class="production__card-price">3500 ₽</p>
                         <button class="production__card-button">В магазин</button>
                     </div>
-                </div>
-                <div class="production__card">
+                </article>
+                <article class="production__card">
                     <img src="images/shop-item-desk3.jpg" alt="Шестиугольная рамка" class="production__img">
                     <h3 class="production__card-title">Шестиугольная рамка</h3>
                     <p class="production__card-text">
@@ -270,25 +356,33 @@
                         <p class="production__card-price"><del class="production__card-old-price">500 ₽</del>400 ₽</p>
                         <button class="production__card-button">В магазин</button>
                     </div>
-                </div>
+                </article>
             </div>
         </section>
     </main>
-    <footer class="footer container">
-        <section class="footer__contacts container" id="contacts">
-            <a class="footer__contacts__link" href="#">
-                <img class="footer__contacts__img" src="svg/001-dribbble.svg" alt="dribbble">
-            </a>
-            <a class="footer__contacts__link" href="#">
-                <img class="footer__contacts__img" src="svg/001-pinterest.svg" alt="pinterest">
-            </a>
-            <a class="footer__contacts__link" href="#">
-                <img class="footer__contacts__img" src="svg/003-tumblr.svg" alt="twitter">
-            </a>
-        </section>
-        <section class="footer__copyright">
+    <footer class="footer">
+        <address class="container" id="contacts">
+            <ul class="footer__contacts">
+                <li>
+                    <a class="footer__contacts__link" href="#">
+                        <img class="footer__contacts__img" src="svg/001-dribbble.svg" alt="dribbble">
+                    </a>
+                </li>
+                <li>
+                    <a class="footer__contacts__link" href="#">
+                        <img class="footer__contacts__img" src="svg/001-pinterest.svg" alt="pinterest">
+                    </a>
+                </li>
+                <li>
+                    <a class="footer__contacts__link" href="#">
+                        <img class="footer__contacts__img" src="svg/003-tumblr.svg" alt="twitter">
+                    </a>
+                </li>
+            </ul>
+        </address>
+        <div class="footer__copyright">
             <p class="footer__copyright-text">Copyright &#169; 2009-2019 City Blog LLC.</p>
-        </section>
+        </div>
     </footer>
     <section class="popup _hidden">
         <div class="popup__card">
